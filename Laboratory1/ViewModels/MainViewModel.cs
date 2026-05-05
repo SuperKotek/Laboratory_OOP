@@ -1,7 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using System.Collections.ObjectModel;
-using Laboratory1;
 
 namespace Laboratory1.ViewModels
 {
@@ -20,17 +19,15 @@ namespace Laboratory1.ViewModels
                 new LanguageViewModel("Русский", "ru-RU"),
                 new LanguageViewModel("English", "en-US")
             ];
-            // По умолчанию выбираем русский
             SelectedLanguage = AvailableLanguages[0];
         }
 
         [RelayCommand]
         private void ChangeLanguage()
         {
-            if (SelectedLanguage != null)
-            {
-                App.SetCulture(SelectedLanguage.CultureCode);
-            }
+            if (SelectedLanguage == null) return;
+
+            Laboratory1.App.SetCulture(SelectedLanguage.CultureCode);
         }
     }
 }

@@ -5,8 +5,7 @@ namespace Laboratory1.ViewModels
 {
     public partial class OneWayBindingViewModel : ObservableObject
     {
-        [ObservableProperty]
-        private int _counter;
+        [ObservableProperty] private int _counter;
 
         [RelayCommand]
         private void Increment() => Counter++;

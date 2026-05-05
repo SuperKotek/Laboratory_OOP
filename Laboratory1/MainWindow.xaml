@@ -3,8 +3,9 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:views="clr-namespace:Laboratory1.Views"
         xmlns:vm="clr-namespace:Laboratory1.ViewModels"
-        xmlns:srv="clr-namespace:Laboratory1.Services"
-        Title="{Binding AppTitle, Source={x:Static srv:LocalizationManager.Instance}}"
+        xmlns:lex="http://wpflocalizeextension.codeplex.com"
+        lex:LocalizeDictionary.DesignCulture="ru-RU"
+        Title="{lex:Loc AppTitle}" 
         Height="700" Width="1000"
         WindowStartupLocation="CenterScreen">
 
@@ -18,9 +19,8 @@
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <!-- Переключатель языка -->
         <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,0,10">
-            <TextBlock Text="{Binding LanguageLabel, Source={x:Static srv:LocalizationManager.Instance}}" 
+            <TextBlock Text="{lex:Loc LanguageLabel}" 
                        VerticalAlignment="Center" Margin="0,0,10,0" FontWeight="Bold"/>
             <ComboBox ItemsSource="{Binding AvailableLanguages}"
                       SelectedItem="{Binding SelectedLanguage}"
@@ -29,21 +29,20 @@
                       SelectionChanged="LanguageComboBox_SelectionChanged"/>
         </StackPanel>
 
-        <!-- Вкладки -->
         <TabControl Grid.Row="1">
-            <TabItem Header="{Binding TabDefault, Source={x:Static srv:LocalizationManager.Instance}}">
+            <TabItem Header="{lex:Loc TabDefault}">
                 <views:DefaultBindingView />
             </TabItem>
-            <TabItem Header="{Binding TabTwoWay, Source={x:Static srv:LocalizationManager.Instance}}">
+            <TabItem Header="{lex:Loc TabTwoWay}">
                 <views:TwoWayBindingView />
             </TabItem>
-            <TabItem Header="{Binding TabOneTime, Source={x:Static srv:LocalizationManager.Instance}}">
+            <TabItem Header="{lex:Loc TabOneTime}">
                 <views:OneTimeBindingView />
             </TabItem>
-            <TabItem Header="{Binding TabOneWay, Source={x:Static srv:LocalizationManager.Instance}}">
+            <TabItem Header="{lex:Loc TabOneWay}">
                 <views:OneWayBindingView />
             </TabItem>
-            <TabItem Header="{Binding TabTriggers, Source={x:Static srv:LocalizationManager.Instance}}">
+            <TabItem Header="{lex:Loc TabTriggers}">
                 <views:TriggersView />
             </TabItem>
         </TabControl>

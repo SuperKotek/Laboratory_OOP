@@ -22,7 +22,7 @@ namespace Laboratory1.Resources {
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    internal class Strings {
+    public class Strings {
         
         private static global::System.Resources.ResourceManager resourceMan;
         
@@ -36,7 +36,7 @@ namespace Laboratory1.Resources {
         ///   Возвращает кэшированный экземпляр ResourceManager, использованный этим классом.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Resources.ResourceManager ResourceManager {
+        public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
                     global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Laboratory1.Resources.Strings", typeof(Strings).Assembly);
@@ -51,7 +51,7 @@ namespace Laboratory1.Resources {
         ///   обращений к ресурсу с помощью этого класса ресурса со строгой типизацией.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Globalization.CultureInfo Culture {
+        public static global::System.Globalization.CultureInfo Culture {
             get {
                 return resourceCulture;
             }
@@ -63,7 +63,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Laboratory1: Привязки и Триггеры.
         /// </summary>
-        internal static string AppTitle {
+        public static string AppTitle {
             get {
                 return ResourceManager.GetString("AppTitle", resourceCulture);
             }
@@ -72,7 +72,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Увеличить в VM.
         /// </summary>
-        internal static string BtnIncrement {
+        public static string BtnIncrement {
             get {
                 return ResourceManager.GetString("BtnIncrement", resourceCulture);
             }
@@ -81,7 +81,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на 2. Прямая привязка к элементу интерфейса (ElementName):.
         /// </summary>
-        internal static string DefaultBinding_ElementNameTitle {
+        public static string DefaultBinding_ElementNameTitle {
             get {
                 return ResourceManager.GetString("DefaultBinding_ElementNameTitle", resourceCulture);
             }
@@ -90,7 +90,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Ввод текста здесь - .
         /// </summary>
-        internal static string DefaultBinding_Placeholder {
+        public static string DefaultBinding_Placeholder {
             get {
                 return ResourceManager.GetString("DefaultBinding_Placeholder", resourceCulture);
             }
@@ -99,7 +99,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на TextBox.Text по умолчанию TwoWay:.
         /// </summary>
-        internal static string DefaultBinding_TextBoxInfo {
+        public static string DefaultBinding_TextBoxInfo {
             get {
                 return ResourceManager.GetString("DefaultBinding_TextBoxInfo", resourceCulture);
             }
@@ -108,7 +108,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на 1. Привязка по умолчанию (режим зависит от свойства контрола).
         /// </summary>
-        internal static string DefaultBinding_Title {
+        public static string DefaultBinding_Title {
             get {
                 return ResourceManager.GetString("DefaultBinding_Title", resourceCulture);
             }
@@ -117,7 +117,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Язык:.
         /// </summary>
-        internal static string LanguageLabel {
+        public static string LanguageLabel {
             get {
                 return ResourceManager.GetString("LanguageLabel", resourceCulture);
             }
@@ -126,7 +126,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Обновлено в VM!.
         /// </summary>
-        internal static string MsgUpdated {
+        public static string MsgUpdated {
             get {
                 return ResourceManager.GetString("MsgUpdated", resourceCulture);
             }
@@ -135,7 +135,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Значение привязано один раз. Изменение VM через 3 сек не обновит UI:.
         /// </summary>
-        internal static string OneTimeBinding_Description {
+        public static string OneTimeBinding_Description {
             get {
                 return ResourceManager.GetString("OneTimeBinding_Description", resourceCulture);
             }
@@ -144,7 +144,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Одноразовая привязка (Mode=OneTime).
         /// </summary>
-        internal static string OneTimeBinding_Title {
+        public static string OneTimeBinding_Title {
             get {
                 return ResourceManager.GetString("OneTimeBinding_Title", resourceCulture);
             }
@@ -153,7 +153,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Обновляется только из VM в UI:.
         /// </summary>
-        internal static string OneWayBinding_Description {
+        public static string OneWayBinding_Description {
             get {
                 return ResourceManager.GetString("OneWayBinding_Description", resourceCulture);
             }
@@ -162,7 +162,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Односторонняя привязка (Mode=OneWay).
         /// </summary>
-        internal static string OneWayBinding_Title {
+        public static string OneWayBinding_Title {
             get {
                 return ResourceManager.GetString("OneWayBinding_Title", resourceCulture);
             }
@@ -171,7 +171,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Привязка по умолчанию.
         /// </summary>
-        internal static string TabDefault {
+        public static string TabDefault {
             get {
                 return ResourceManager.GetString("TabDefault", resourceCulture);
             }
@@ -180,7 +180,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Одноразовая привязка.
         /// </summary>
-        internal static string TabOneTime {
+        public static string TabOneTime {
             get {
                 return ResourceManager.GetString("TabOneTime", resourceCulture);
             }
@@ -189,7 +189,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Односторонние привязки.
         /// </summary>
-        internal static string TabOneWay {
+        public static string TabOneWay {
             get {
                 return ResourceManager.GetString("TabOneWay", resourceCulture);
             }
@@ -198,7 +198,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Триггеры.
         /// </summary>
-        internal static string TabTriggers {
+        public static string TabTriggers {
             get {
                 return ResourceManager.GetString("TabTriggers", resourceCulture);
             }
@@ -207,7 +207,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Двухсторонняя привязка.
         /// </summary>
-        internal static string TabTwoWay {
+        public static string TabTwoWay {
             get {
                 return ResourceManager.GetString("TabTwoWay", resourceCulture);
             }
@@ -216,7 +216,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Активировать статус.
         /// </summary>
-        internal static string TriggersView_CheckBox {
+        public static string TriggersView_CheckBox {
             get {
                 return ResourceManager.GetString("TriggersView_CheckBox", resourceCulture);
             }
@@ -225,7 +225,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Кликните для анимации.
         /// </summary>
-        internal static string TriggersView_ClickButton {
+        public static string TriggersView_ClickButton {
             get {
                 return ResourceManager.GetString("TriggersView_ClickButton", resourceCulture);
             }
@@ -234,7 +234,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Условие A.
         /// </summary>
-        internal static string TriggersView_ConditionA {
+        public static string TriggersView_ConditionA {
             get {
                 return ResourceManager.GetString("TriggersView_ConditionA", resourceCulture);
             }
@@ -243,7 +243,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Условие B.
         /// </summary>
-        internal static string TriggersView_ConditionB {
+        public static string TriggersView_ConditionB {
             get {
                 return ResourceManager.GetString("TriggersView_ConditionB", resourceCulture);
             }
@@ -252,7 +252,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на DataTrigger (зависит от Binding/VM):.
         /// </summary>
-        internal static string TriggersView_DataTrigger {
+        public static string TriggersView_DataTrigger {
             get {
                 return ResourceManager.GetString("TriggersView_DataTrigger", resourceCulture);
             }
@@ -261,7 +261,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Активно!.
         /// </summary>
-        internal static string TriggersView_DataTriggerTextActive {
+        public static string TriggersView_DataTriggerTextActive {
             get {
                 return ResourceManager.GetString("TriggersView_DataTriggerTextActive", resourceCulture);
             }
@@ -270,7 +270,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Если эта надпись зеленая - статус активирован.
         /// </summary>
-        internal static string TriggersView_DataTriggerTextInactive {
+        public static string TriggersView_DataTriggerTextInactive {
             get {
                 return ResourceManager.GetString("TriggersView_DataTriggerTextInactive", resourceCulture);
             }
@@ -279,7 +279,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на EventTrigger (анимация по событию Click):.
         /// </summary>
-        internal static string TriggersView_EventTrigger {
+        public static string TriggersView_EventTrigger {
             get {
                 return ResourceManager.GetString("TriggersView_EventTrigger", resourceCulture);
             }
@@ -288,7 +288,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Наведите курсор.
         /// </summary>
-        internal static string TriggersView_HoverButton {
+        public static string TriggersView_HoverButton {
             get {
                 return ResourceManager.GetString("TriggersView_HoverButton", resourceCulture);
             }
@@ -297,7 +297,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на MultiDataTrigger (несколько условий):.
         /// </summary>
-        internal static string TriggersView_MultiDataTrigger {
+        public static string TriggersView_MultiDataTrigger {
             get {
                 return ResourceManager.GetString("TriggersView_MultiDataTrigger", resourceCulture);
             }
@@ -306,7 +306,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Все условия выполнены.
         /// </summary>
-        internal static string TriggersView_MultiTriggerTextActive {
+        public static string TriggersView_MultiTriggerTextActive {
             get {
                 return ResourceManager.GetString("TriggersView_MultiTriggerTextActive", resourceCulture);
             }
@@ -315,7 +315,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Если эта надпись синяя - оба условия активированы.
         /// </summary>
-        internal static string TriggersView_MultiTriggerTextInactive {
+        public static string TriggersView_MultiTriggerTextInactive {
             get {
                 return ResourceManager.GetString("TriggersView_MultiTriggerTextInactive", resourceCulture);
             }
@@ -324,7 +324,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на PropertyTrigger (IsMouseOver):.
         /// </summary>
-        internal static string TriggersView_PropertyTrigger {
+        public static string TriggersView_PropertyTrigger {
             get {
                 return ResourceManager.GetString("TriggersView_PropertyTrigger", resourceCulture);
             }
@@ -333,7 +333,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Триггеры в WPF.
         /// </summary>
-        internal static string TriggersView_Title {
+        public static string TriggersView_Title {
             get {
                 return ResourceManager.GetString("TriggersView_Title", resourceCulture);
             }
@@ -342,7 +342,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Ввод текста здесь - .
         /// </summary>
-        internal static string TwoWayBinding_Placeholder {
+        public static string TwoWayBinding_Placeholder {
             get {
                 return ResourceManager.GetString("TwoWayBinding_Placeholder", resourceCulture);
             }
@@ -351,7 +351,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Двухсторонняя привязка (Mode=TwoWay).
         /// </summary>
-        internal static string TwoWayBinding_Title {
+        public static string TwoWayBinding_Title {
             get {
                 return ResourceManager.GetString("TwoWayBinding_Title", resourceCulture);
             }
@@ -360,7 +360,7 @@ namespace Laboratory1.Resources {
         /// <summary>
         ///   Ищет локализованную строку, похожую на Значение из VM:.
         /// </summary>
-        internal static string TwoWayBinding_VMLabel {
+        public static string TwoWayBinding_VMLabel {
             get {
                 return ResourceManager.GetString("TwoWayBinding_VMLabel", resourceCulture);
             }
