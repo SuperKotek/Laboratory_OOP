@@ -8,16 +8,22 @@
     </UserControl.DataContext>
 
     <StackPanel>
-        <TextBlock Text="1. Привязка по умолчанию (режим зависит от свойства контрола)" 
+        <TextBlock Text="{DynamicResource DefaultBinding_Title}" 
                    FontWeight="Bold" Margin="0,0,0,10"/>
 
-        <TextBlock Text="TextBox.Text по умолчанию TwoWay:"/>
-        <TextBox Text="{Binding DefaultText, UpdateSourceTrigger=PropertyChanged}" Margin="0,5"/>
-        <TextBlock Text="{Binding DefaultText}" Foreground="Gray"/>
+        <TextBlock Text="{DynamicResource DefaultBinding_TextBoxInfo}"/>
+        <TextBox x:Name="DefaultInputBox" 
+                 Text="{DynamicResource DefaultBinding_Placeholder}" 
+                 Margin="0,5"/>
+        <TextBlock Text="{Binding Text, ElementName=DefaultInputBox}" 
+                   Foreground="Gray"/>
 
-        <TextBlock Text="2. Прямая привязка к элементу интерфейса (ElementName):" 
+        <TextBlock Text="{DynamicResource DefaultBinding_ElementNameTitle}" 
                    FontWeight="Bold" Margin="0,15,0,5"/>
-        <TextBox x:Name="DirectSourceBox" Text="Ввод текста здесь - " Margin="0,5"/>
-        <TextBlock Text="{Binding Text, ElementName=DirectSourceBox}" Foreground="Gray"/>
+        <TextBox x:Name="DirectSourceBox" 
+                 Text="{DynamicResource DefaultBinding_Placeholder}" 
+                 Margin="0,5"/>
+        <TextBlock Text="{Binding Text, ElementName=DirectSourceBox}" 
+                   Foreground="Gray"/>
     </StackPanel>
 </UserControl>

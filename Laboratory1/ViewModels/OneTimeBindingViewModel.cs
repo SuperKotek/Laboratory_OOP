@@ -2,6 +2,7 @@
 using System;
 using System.Threading.Tasks;
 using System.Windows;
+using Laboratory1.Services;
 
 namespace Laboratory1.ViewModels
 {
@@ -14,7 +15,8 @@ namespace Laboratory1.ViewModels
         private async Task UpdateAfterDelayAsync()
         {
             await Task.Delay(3000);
-            Application.Current.Dispatcher.Invoke(() => TimeValue = "Обновлено в VM!");
+            var message = LocalizationService.GetString("MsgUpdated");
+            Application.Current.Dispatcher.Invoke(() => TimeValue = message);
         }
     }
 }

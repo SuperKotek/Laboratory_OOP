@@ -8,10 +8,16 @@
     </UserControl.DataContext>
 
     <StackPanel>
-        <TextBlock Text="Двусторонняя привязка (Mode=TwoWay)" FontWeight="Bold" Margin="0,0,0,10"/>
-        <TextBox Text="{Binding InputText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+        <TextBlock Text="{DynamicResource TwoWayBinding_Title}" 
+                   FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <TextBox x:Name="TwoWayInputBox" 
+                 Text="{DynamicResource TwoWayBinding_Placeholder}" 
                  Margin="0,5" Padding="5"/>
-        <TextBlock Text="Значение из VM:" Margin="0,5"/>
-        <TextBlock Text="{Binding InputText}" Background="#E0F7FA" Padding="5"/>
+
+        <TextBlock Text="{DynamicResource TwoWayBinding_VMLabel}" 
+                   Margin="0,5"/>
+        <TextBlock Text="{Binding Text, ElementName=TwoWayInputBox}" 
+                   Background="#E0F7FA" Padding="5"/>
     </StackPanel>
 </UserControl>

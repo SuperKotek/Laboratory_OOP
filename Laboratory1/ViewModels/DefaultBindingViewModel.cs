@@ -4,6 +4,6 @@ namespace Laboratory1.ViewModels
 {
     public partial class DefaultBindingViewModel : ObservableObject
     {
-        [ObservableProperty] private string _defaultText = "Ввод текста здесь - ";
+        [ObservableProperty] private string _defaultText = string.Empty;
     }
 }

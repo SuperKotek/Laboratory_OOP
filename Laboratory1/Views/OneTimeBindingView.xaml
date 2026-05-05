@@ -8,8 +8,8 @@
     </UserControl.DataContext>
 
     <StackPanel>
-        <TextBlock Text="Одноразовая привязка (Mode=OneTime)" FontWeight="Bold" Margin="0,0,0,10"/>
-        <TextBlock Text="Значение привязано один раз. Изменение VM через 3 сек не обновит UI:"/>
+        <TextBlock Text="{DynamicResource OneTimeBinding_Title}" FontWeight="Bold" Margin="0,0,0,10"/>
+        <TextBlock Text="{DynamicResource OneTimeBinding_Description}"/>
         <TextBlock Text="{Binding TimeValue, Mode=OneTime}" FontSize="24" Margin="0,10"/>
     </StackPanel>
 </UserControl>

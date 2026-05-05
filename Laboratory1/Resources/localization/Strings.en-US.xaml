@@ -1,0 +1,45 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+
+  <sys:String x:Key="AppTitle">Laboratory1: Bindings &amp; Triggers</sys:String>
+  <sys:String x:Key="TabDefault">Default Binding</sys:String>
+  <sys:String x:Key="TabTwoWay">TwoWay Binding</sys:String>
+  <sys:String x:Key="TabOneTime">OneTime Binding</sys:String>
+  <sys:String x:Key="TabOneWay">OneWay Bindings</sys:String>
+  <sys:String x:Key="TabTriggers">Triggers</sys:String>
+  <sys:String x:Key="LanguageLabel">Language:</sys:String>
+  <sys:String x:Key="BtnIncrement">Increment in VM</sys:String>
+  <sys:String x:Key="MsgUpdated">Updated in VM!</sys:String>
+
+  <sys:String x:Key="TwoWayBinding_Title">TwoWay Binding (Mode=TwoWay)</sys:String>
+  <sys:String x:Key="TwoWayBinding_VMLabel">Value from VM:</sys:String>
+
+  <sys:String x:Key="OneTimeBinding_Title">OneTime Binding (Mode=OneTime)</sys:String>
+  <sys:String x:Key="OneTimeBinding_Description">Value is bound once. VM changes after 3 sec will NOT update UI:</sys:String>
+
+  <sys:String x:Key="OneWayBinding_Title">OneWay Binding (Mode=OneWay)</sys:String>
+  <sys:String x:Key="OneWayBinding_Description">Updates only from VM to UI:</sys:String>
+
+  <sys:String x:Key="DefaultBinding_Title">1. Default Binding (mode depends on control property)</sys:String>
+  <sys:String x:Key="DefaultBinding_TextBoxInfo">TextBox.Text defaults to TwoWay:</sys:String>
+  <sys:String x:Key="DefaultBinding_ElementNameTitle">2. Direct binding to UI element (ElementName):</sys:String>
+  <sys:String x:Key="DefaultBinding_Placeholder">Enter text here - </sys:String>
+
+  <sys:String x:Key="TwoWayBinding_Placeholder">Enter text here - </sys:String>
+
+  <sys:String x:Key="TriggersView_Title">Triggers in WPF</sys:String>
+  <sys:String x:Key="TriggersView_PropertyTrigger">PropertyTrigger (IsMouseOver):</sys:String>
+  <sys:String x:Key="TriggersView_HoverButton">Hover over me</sys:String>
+  <sys:String x:Key="TriggersView_DataTrigger">DataTrigger (depends on Binding/VM):</sys:String>
+  <sys:String x:Key="TriggersView_CheckBox">Activate status</sys:String>
+  <sys:String x:Key="TriggersView_DataTriggerTextInactive">If this text is green - status is activated</sys:String>
+  <sys:String x:Key="TriggersView_DataTriggerTextActive">Active!</sys:String>
+  <sys:String x:Key="TriggersView_EventTrigger">EventTrigger (animation on Click event):</sys:String>
+  <sys:String x:Key="TriggersView_ClickButton">Click for animation</sys:String>
+  <sys:String x:Key="TriggersView_MultiDataTrigger">MultiDataTrigger (multiple conditions):</sys:String>
+  <sys:String x:Key="TriggersView_ConditionA">Condition A</sys:String>
+  <sys:String x:Key="TriggersView_ConditionB">Condition B</sys:String>
+  <sys:String x:Key="TriggersView_MultiTriggerTextInactive">If this text is blue - both conditions are activated</sys:String>
+  <sys:String x:Key="TriggersView_MultiTriggerTextActive">All conditions met</sys:String>
+</ResourceDictionary>

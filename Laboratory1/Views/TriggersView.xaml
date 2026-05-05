@@ -33,20 +33,20 @@
     </UserControl.Resources>
 
     <StackPanel>
-        <TextBlock Text="Триггеры в WPF" FontWeight="Bold" FontSize="16" Margin="0,0,0,15"/>
+        <TextBlock Text="{DynamicResource TriggersView_Title}" FontWeight="Bold" FontSize="16" Margin="0,0,0,15"/>
 
-        <TextBlock Text="PropertyTrigger (IsMouseOver):"/>
-        <Button Content="Наведите курсор" Style="{StaticResource HoverButtonStyle}" 
+        <TextBlock Text="{DynamicResource TriggersView_PropertyTrigger}"/>
+        <Button Content="{DynamicResource TriggersView_HoverButton}" Style="{StaticResource HoverButtonStyle}" 
                 Margin="0,5" Padding="10"/>
 
-        <TextBlock Text="DataTrigger (зависит от Binding/VM):" Margin="0,15,0,5"/>
-        <CheckBox Content="Активировать статус" IsChecked="{Binding IsEnabled}" Margin="0,5"/>
-        <TextBlock Text="Если эта надпись зеленая - статус активирован">
+        <TextBlock Text="{DynamicResource TriggersView_DataTrigger}" Margin="0,15,0,5"/>
+        <CheckBox Content="{DynamicResource TriggersView_CheckBox}" IsChecked="{Binding IsEnabled}" Margin="0,5"/>
+        <TextBlock Text="{DynamicResource TriggersView_DataTriggerTextInactive}">
             <TextBlock.Style>
                 <Style TargetType="TextBlock">
                     <Style.Triggers>
                         <DataTrigger Binding="{Binding IsEnabled}" Value="True">
-                            <Setter Property="Text" Value="Активно!"/>
+                            <Setter Property="Text" Value="{DynamicResource TriggersView_DataTriggerTextActive}"/>
                             <Setter Property="Foreground" Value="Green"/>
                         </DataTrigger>
                     </Style.Triggers>
@@ -54,16 +54,16 @@
             </TextBlock.Style>
         </TextBlock>
 
-        <TextBlock Text="EventTrigger (анимация по событию Click):" Margin="0,15,0,5"/>
-        <Button Content="Кликните для анимации" Style="{StaticResource ClickAnimStyle}" 
+        <TextBlock Text="{DynamicResource TriggersView_EventTrigger}" Margin="0,15,0,5"/>
+        <Button Content="{DynamicResource TriggersView_ClickButton}" Style="{StaticResource ClickAnimStyle}" 
                 Margin="0,5" Padding="10"/>
 
-        <TextBlock Text="MultiDataTrigger (несколько условий):" Margin="0,15,0,5"/>
+        <TextBlock Text="{DynamicResource TriggersView_MultiDataTrigger}" Margin="0,15,0,5"/>
         <StackPanel Orientation="Horizontal">
-            <CheckBox Content="Условие A" IsChecked="{Binding ConditionA}" Margin="0,0,15,0"/>
-            <CheckBox Content="Условие B" IsChecked="{Binding ConditionB}"/>
+            <CheckBox Content="{DynamicResource TriggersView_ConditionA}" IsChecked="{Binding ConditionA}" Margin="0,0,15,0"/>
+            <CheckBox Content="{DynamicResource TriggersView_ConditionB}" IsChecked="{Binding ConditionB}"/>
         </StackPanel>
-        <TextBlock Text="Если эта надпись синяя - оба условия активированы">
+        <TextBlock Text="{DynamicResource TriggersView_MultiTriggerTextInactive}">
             <TextBlock.Style>
                 <Style TargetType="TextBlock">
                     <Style.Triggers>
@@ -72,7 +72,7 @@
                                 <Condition Binding="{Binding ConditionA}" Value="True"/>
                                 <Condition Binding="{Binding ConditionB}" Value="True"/>
                             </MultiDataTrigger.Conditions>
-                            <Setter Property="Text" Value="Все условия выполнены"/>
+                            <Setter Property="Text" Value="{DynamicResource TriggersView_MultiTriggerTextActive}"/>
                             <Setter Property="Foreground" Value="Blue"/>
                             <Setter Property="FontWeight" Value="Bold"/>
                         </MultiDataTrigger>
