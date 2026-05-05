@@ -1,0 +1,23 @@
+﻿<UserControl x:Class="Laboratory1.Views.DefaultBindingView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Laboratory1.ViewModels"
+             Margin="15">
+    <UserControl.DataContext>
+        <vm:DefaultBindingViewModel />
+    </UserControl.DataContext>
+
+    <StackPanel>
+        <TextBlock Text="1. Привязка по умолчанию (режим зависит от свойства контрола)" 
+                   FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <TextBlock Text="TextBox.Text по умолчанию TwoWay:"/>
+        <TextBox Text="{Binding DefaultText, UpdateSourceTrigger=PropertyChanged}" Margin="0,5"/>
+        <TextBlock Text="{Binding DefaultText}" Foreground="Gray"/>
+
+        <TextBlock Text="2. Прямая привязка к элементу интерфейса (ElementName):" 
+                   FontWeight="Bold" Margin="0,15,0,5"/>
+        <TextBox x:Name="DirectSourceBox" Text="Вводи сюда..." Margin="0,5"/>
+        <TextBlock Text="{Binding Text, ElementName=DirectSourceBox}" Foreground="Gray"/>
+    </StackPanel>
+</UserControl>
