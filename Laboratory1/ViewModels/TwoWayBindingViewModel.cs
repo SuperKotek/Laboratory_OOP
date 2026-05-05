@@ -1,14 +1,9 @@
-﻿using Laboratory1.Core;
+﻿using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace Laboratory1.ViewModels
 {
-    public class TwoWayBindingViewModel : ViewModelBase
+    public partial class TwoWayBindingViewModel : ObservableObject
     {
-        private string _inputText = "Введи текст...";
-        public string InputText
-        {
-            get => _inputText;
-            set { _inputText = value; OnPropertyChanged(); }
-        }
+        [ObservableProperty] private string _inputText = "Ввод текста здесь - ";
     }
 }

@@ -17,7 +17,7 @@
 
         <TextBlock Text="2. Прямая привязка к элементу интерфейса (ElementName):" 
                    FontWeight="Bold" Margin="0,15,0,5"/>
-        <TextBox x:Name="DirectSourceBox" Text="Вводи сюда..." Margin="0,5"/>
+        <TextBox x:Name="DirectSourceBox" Text="Ввод текста здесь - " Margin="0,5"/>
         <TextBlock Text="{Binding Text, ElementName=DirectSourceBox}" Foreground="Gray"/>
     </StackPanel>
 </UserControl>

@@ -1,16 +1,11 @@
-﻿using Laboratory1.Core;
+﻿using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace Laboratory1.ViewModels
 {
-    public class TriggersViewModel : ViewModelBase
+    public partial class TriggersViewModel : ObservableObject
     {
-        private bool _isEnabled;
-        public bool IsEnabled { get => _isEnabled; set { _isEnabled = value; OnPropertyChanged(); } }
-
-        private bool _conditionA;
-        public bool ConditionA { get => _conditionA; set { _conditionA = value; OnPropertyChanged(); } }
-
-        private bool _conditionB;
-        public bool ConditionB { get => _conditionB; set { _conditionB = value; OnPropertyChanged(); } }
+        [ObservableProperty] private bool _isEnabled;
+        [ObservableProperty] private bool _conditionA;
+        [ObservableProperty] private bool _conditionB;
     }
 }

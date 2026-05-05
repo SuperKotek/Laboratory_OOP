@@ -1,14 +1,9 @@
-﻿using Laboratory1.Core;
+﻿using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace Laboratory1.ViewModels
 {
-    public class DefaultBindingViewModel : ViewModelBase
+    public partial class DefaultBindingViewModel : ObservableObject
     {
-        private string _defaultText = "Текст по умолчанию (TwoWay у TextBox)";
-        public string DefaultText
-        {
-            get => _defaultText;
-            set { _defaultText = value; OnPropertyChanged(); }
-        }
+        [ObservableProperty] private string _defaultText = "Ввод текста здесь - ";
     }
 }

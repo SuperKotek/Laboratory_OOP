@@ -1,18 +1,15 @@
-﻿using Laboratory1.Core;
-using System.Windows.Input;
+﻿using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using System.Diagnostics.Metrics;
 
 namespace Laboratory1.ViewModels
 {
-    public class OneWayBindingViewModel : ViewModelBase
+    public partial class OneWayBindingViewModel : ObservableObject
     {
-        private int _counter;
-        public int Counter
-        {
-            get => _counter;
-            set { _counter = value; OnPropertyChanged(); }
-        }
-        public ICommand IncrementCommand { get; }
+        [ObservableProperty] private int _counter;
 
-        public OneWayBindingViewModel() => IncrementCommand = new RelayCommand(() => Counter++);
+        // Генерирует свойство IncrementCommand типа IRelayCommand
+        [RelayCommand]
+        private void Increment() => Counter++;
     }
 }

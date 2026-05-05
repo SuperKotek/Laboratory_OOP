@@ -1,24 +1,20 @@
-﻿using Laboratory1.Core;
+﻿using CommunityToolkit.Mvvm.ComponentModel;
 using System;
-using System.Windows.Threading;
+using System.Threading.Tasks;
+using System.Windows;
 
 namespace Laboratory1.ViewModels
 {
-    public class OneTimeBindingViewModel : ViewModelBase
+    public partial class OneTimeBindingViewModel : ObservableObject
     {
-        private string _timeValue = DateTime.Now.ToString("HH:mm:ss");
-        public string TimeValue
-        {
-            get => _timeValue;
-            set { _timeValue = value; OnPropertyChanged(); }
-        }
+        [ObservableProperty] private string _timeValue = DateTime.Now.ToString("HH:mm:ss");
 
-        public OneTimeBindingViewModel()
+        public OneTimeBindingViewModel() => _ = UpdateAfterDelayAsync();
+
+        private async Task UpdateAfterDelayAsync()
         {
-            // Через 3 секунды значение изменится, но UI НЕ обновится из-за Mode=OneTime в XAML
-            var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(3) };
-            timer.Tick += (s, e) => { TimeValue = "Обновлено в VM!"; timer.Stop(); };
-            timer.Start();
+            await Task.Delay(3000);
+            Application.Current.Dispatcher.Invoke(() => TimeValue = "Обновлено в VM!");
         }
     }
 }
