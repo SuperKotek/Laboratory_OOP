@@ -2,6 +2,7 @@
 using System.Windows.Controls;
 using Laboratory1.ViewModels;
 
+// Для ветки
 namespace Laboratory1
 {
     public partial class MainWindow : Window
