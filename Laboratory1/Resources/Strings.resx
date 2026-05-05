@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msIsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msOrdinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msOrdinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msOrdinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msOrdinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msOrdinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msOrdinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="AppTitle" xml:space="preserve"><value>Laboratory1: Привязки и Триггеры</value></data>
+  <data name="TabDefault" xml:space="preserve"><value>Привязка по умолчанию</value></data>
+  <data name="TabTwoWay" xml:space="preserve"><value>Двухсторонняя привязка</value></data>
+  <data name="TabOneTime" xml:space="preserve"><value>Одноразовая привязка</value></data>
+  <data name="TabOneWay" xml:space="preserve"><value>Односторонние привязки</value></data>
+  <data name="TabTriggers" xml:space="preserve"><value>Триггеры</value></data>
+  <data name="LanguageLabel" xml:space="preserve"><value>Язык:</value></data>
+  <data name="BtnIncrement" xml:space="preserve"><value>Увеличить в VM</value></data>
+  <data name="MsgUpdated" xml:space="preserve"><value>Обновлено в VM!</value></data>
+  <data name="DefaultBinding_Title" xml:space="preserve"><value>1. Привязка по умолчанию (режим зависит от свойства контрола)</value></data>
+  <data name="DefaultBinding_TextBoxInfo" xml:space="preserve"><value>TextBox.Text по умолчанию TwoWay:</value></data>
+  <data name="DefaultBinding_ElementNameTitle" xml:space="preserve"><value>2. Прямая привязка к элементу интерфейса (ElementName):</value></data>
+  <data name="DefaultBinding_Placeholder" xml:space="preserve"><value>Ввод текста здесь - </value></data>
+  <data name="TwoWayBinding_Title" xml:space="preserve"><value>Двухсторонняя привязка (Mode=TwoWay)</value></data>
+  <data name="TwoWayBinding_VMLabel" xml:space="preserve"><value>Значение из VM:</value></data>
+  <data name="TwoWayBinding_Placeholder" xml:space="preserve"><value>Ввод текста здесь - </value></data>
+  <data name="OneTimeBinding_Title" xml:space="preserve"><value>Одноразовая привязка (Mode=OneTime)</value></data>
+  <data name="OneTimeBinding_Description" xml:space="preserve"><value>Значение привязано один раз. Изменение VM через 3 сек не обновит UI:</value></data>
+  <data name="OneWayBinding_Title" xml:space="preserve"><value>Односторонняя привязка (Mode=OneWay)</value></data>
+  <data name="OneWayBinding_Description" xml:space="preserve"><value>Обновляется только из VM в UI:</value></data>
+  <data name="TriggersView_Title" xml:space="preserve"><value>Триггеры в WPF</value></data>
+  <data name="TriggersView_PropertyTrigger" xml:space="preserve"><value>PropertyTrigger (IsMouseOver):</value></data>
+  <data name="TriggersView_HoverButton" xml:space="preserve"><value>Наведите курсор</value></data>
+  <data name="TriggersView_DataTrigger" xml:space="preserve"><value>DataTrigger (зависит от Binding/VM):</value></data>
+  <data name="TriggersView_CheckBox" xml:space="preserve"><value>Активировать статус</value></data>
+  <data name="TriggersView_DataTriggerTextInactive" xml:space="preserve"><value>Если эта надпись зеленая - статус активирован</value></data>
+  <data name="TriggersView_DataTriggerTextActive" xml:space="preserve"><value>Активно!</value></data>
+  <data name="TriggersView_EventTrigger" xml:space="preserve"><value>EventTrigger (анимация по событию Click):</value></data>
+  <data name="TriggersView_ClickButton" xml:space="preserve"><value>Кликните для анимации</value></data>
+  <data name="TriggersView_MultiDataTrigger" xml:space="preserve"><value>MultiDataTrigger (несколько условий):</value></data>
+  <data name="TriggersView_ConditionA" xml:space="preserve"><value>Условие A</value></data>
+  <data name="TriggersView_ConditionB" xml:space="preserve"><value>Условие B</value></data>
+  <data name="TriggersView_MultiTriggerTextInactive" xml:space="preserve"><value>Если эта надпись синяя - оба условия активированы</value></data>
+  <data name="TriggersView_MultiTriggerTextActive" xml:space="preserve"><value>Все условия выполнены</value></data>
+</root>
