@@ -1,5 +1,4 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
-
 namespace Laboratory1.ViewModels
 {
     public partial class TriggersViewModel : ObservableObject
