@@ -2,22 +2,22 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:vm="clr-namespace:Laboratory1.ViewModels"
-             xmlns:svc="clr-namespace:Laboratory1.Services"
              Margin="15">
     <UserControl.DataContext>
         <vm:TwoWayBindingViewModel />
     </UserControl.DataContext>
 
     <StackPanel>
-        <TextBlock Text="{Binding TwoWayBinding_Title, Source={x:Static svc:LocalizationService.Instance}}" 
+        <TextBlock Text="{DynamicResource TwoWayBinding_Title}" 
                    FontWeight="Bold" Margin="0,0,0,10"/>
 
-        <TextBox Text="{Binding TwoWayBinding_Placeholder, Source={x:Static svc:LocalizationService.Instance}, Mode=OneWay}" 
+        <TextBox x:Name="TwoWayInputBox" 
+                 Text="{DynamicResource TwoWayBinding_Placeholder}" 
                  Margin="0,5" Padding="5"/>
 
-        <TextBlock Text="{Binding TwoWayBinding_VMLabel, Source={x:Static svc:LocalizationService.Instance}}" 
+        <TextBlock Text="{DynamicResource TwoWayBinding_VMLabel}" 
                    Margin="0,5"/>
-        <TextBlock Text="{Binding TwoWayBinding_Placeholder, Source={x:Static svc:LocalizationService.Instance}}" 
+        <TextBlock Text="{Binding Text, ElementName=TwoWayInputBox}" 
                    Background="#E0F7FA" Padding="5"/>
     </StackPanel>
 </UserControl>

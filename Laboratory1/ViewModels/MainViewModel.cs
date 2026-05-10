@@ -22,14 +22,12 @@ namespace Laboratory1.ViewModels
             SelectedLanguage = AvailableLanguages[0];
         }
 
-        // Этот метод вызывается автоматически при изменении SelectedLanguage
-        // CommunityToolkit.Mvvm генерирует его вызов сам
-        partial void OnSelectedLanguageChanged(LanguageViewModel? value)
+        [RelayCommand]
+        private void ChangeLanguage()
         {
-            if (value != null)
-            {
-                Laboratory1.App.SetCulture(value.CultureCode);
-            }
+            if (SelectedLanguage == null) return;
+            // Вызываем метод смены языка из App
+            Laboratory1.App.SetCulture(SelectedLanguage.CultureCode);
         }
     }
 }

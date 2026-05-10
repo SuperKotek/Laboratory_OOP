@@ -2,16 +2,14 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:vm="clr-namespace:Laboratory1.ViewModels"
-             xmlns:svc="clr-namespace:Laboratory1.Services"
              Margin="15">
     <UserControl.DataContext>
         <vm:OneTimeBindingViewModel />
     </UserControl.DataContext>
 
     <StackPanel>
-        <TextBlock Text="{Binding OneTimeBinding_Title, Source={x:Static svc:LocalizationService.Instance}}" 
-                   FontWeight="Bold" Margin="0,0,0,10"/>
-        <TextBlock Text="{Binding OneTimeBinding_Description, Source={x:Static svc:LocalizationService.Instance}}"/>
+        <TextBlock Text="{DynamicResource OneTimeBinding_Title}" FontWeight="Bold" Margin="0,0,0,10"/>
+        <TextBlock Text="{DynamicResource OneTimeBinding_Description}"/>
         <TextBlock Text="{Binding TimeValue, Mode=OneTime}" FontSize="24" Margin="0,10"/>
     </StackPanel>
 </UserControl>
